@@ -37,21 +37,20 @@ st.markdown(
 
 # INVESTRO HEADER
 
-st.markdown("""
-<div class="investro-topbar">
-
-    <div class="investro-logo">IV</div>
-
-    <div>
-        <div class="investro-name">InVestro</div>
-
-        <div class="investro-tagline">
-            India's Startup Funding & Investment Analytics Platform
+st.markdown(
+    """
+    <div class="investro-topbar">
+        <div class="investro-logo">IV</div>
+        <div>
+            <div class="investro-name">InVestro</div>
+            <div class="investro-tagline">
+                India's Startup Funding & Investment Analytics Platform
+            </div>
         </div>
     </div>
-
-</div>
-""", unsafe_allow_html=True)
+    """,
+    unsafe_allow_html=True
+)
 
 
 # SIDEBAR
