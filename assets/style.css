@@ -1,0 +1,154 @@
+
+/* FORCE LIGHT MAIN THEME */
+[data-testid="stAppViewContainer"] {
+    background-color: #f8fafc !important;
+}
+
+[data-testid="stMain"] {
+    background-color: #f8fafc !important;
+    color: #1e293b !important;
+}
+
+/* BLACK TOP HEADER */
+[data-testid="stHeader"] {
+    background-color: #050505 !important;
+    height: 4.8rem !important;
+}
+
+[data-testid="stHeader"] button,
+[data-testid="stHeader"] svg {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+/* INVESTRO BRANDING */
+.investro-topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: calc(100% - 190px);
+    height: 4.8rem;
+    background: #050505;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    padding-left: 2rem;
+    gap: 14px;
+    pointer-events: none;
+    box-sizing: border-box;
+}
+
+.investro-logo {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    border: 1px solid #3b82f6;
+}
+
+.investro-name {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    line-height: 1.2;
+}
+
+.investro-tagline {
+    color: #b6c2d2;
+    font-size: 12px;
+    margin-top: 3px;
+    letter-spacing: 0.3px;
+}
+
+/* MAIN CONTENT */
+.block-container {
+    padding-top: 5.5rem;
+    padding-bottom: 2rem;
+}
+
+[data-testid="stMain"] h1 {
+    color: #1e3a8a !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3 {
+    color: #1e293b !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMain"] p,
+[data-testid="stMain"] label {
+    color: #475569 !important;
+}
+
+/* SIDEBAR */
+[data-testid="stSidebar"] {
+    background-color: #172554 !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] [data-baseweb="select"] {
+    background-color: #263b67 !important;
+}
+
+/* SEARCH BUTTON */
+div.stButton > button {
+    background-color: #2563eb !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 8px 20px !important;
+}
+
+div.stButton > button:hover {
+    background-color: #1d4ed8 !important;
+    color: white !important;
+}
+
+/* DATAFRAME */
+[data-testid="stDataFrame"] {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+hr {
+    border-color: #e2e8f0 !important;
+}
+
+/* RESPONSIVE HEADER */
+@media (max-width: 700px) {
+    .investro-topbar {
+        padding-left: 0.8rem;
+        width: calc(100% - 100px);
+        gap: 8px;
+    }
+
+    .investro-name {
+        font-size: 19px;
+    }
+
+    .investro-tagline {
+        font-size: 9px;
+    }
+
+    .investro-logo {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        font-size: 14px;
+    }
+}
