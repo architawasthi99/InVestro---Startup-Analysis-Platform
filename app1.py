@@ -3,9 +3,9 @@ import streamlit as st
 from pathlib import Path
 
 from utils.data_loader import load_data
-from pages.overall_analysis import show_overall_analysis
-from pages.startup_analysis import show_startup_analysis
-from pages.investor_analysis import show_investor_analysis
+from views.overall_analysis import show_overall_analysis
+from views.startup_analysis import show_startup_analysis
+from views.investor_analysis import show_investor_analysis
 
 
 # PAGE CONFIGURATION
