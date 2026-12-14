@@ -9,7 +9,7 @@ def show_investor_analysis(df):
 
     selected_investor = st.sidebar.selectbox(
         "Select Investor",
-        sorted(df['Investors'].dropna().unique().tolist())
+        sorted(set(df['Investors'].str.split(',').sum()))
     )
 
     btn2 = st.sidebar.button(
