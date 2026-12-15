@@ -19,9 +19,11 @@ def show_investor_analysis(df):
 
     if btn2:
 
-        investor_data = df[
-            df['Investors'] == selected_investor
-        ]
+        investor_data = df[df['Investors'].str.contains(selected_investor,na=False)]
+        investor_data=investor_data.sort_values(
+            by='Date',
+            ascending=False
+        )
 
         st.subheader(f"Funding Analysis of {selected_investor}")
 
